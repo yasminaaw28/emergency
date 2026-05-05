@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/burger.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/infographic.css">
+  <link rel="icon" type="image/png" href="img/fav.png">
+  <title>Emergency Site</title>
+</head>
+
+<body id="instruction">
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html" class="logo-link">
+          <img src="Document.svg" alt="Advarsel logo">
+        </a>
+      </div>
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Instruktioner</a></li>
+        <li><a class="menuItem" href="register.html">Indberet</a></li>
+      </ul>
+      <button id="darkmode-btn">Dark mode</button>
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Instruktioner ved oversvømmelse</h1>
+
+    <p class="inf">Vær opmærksom på, hvordan vejret udvikler sig i dit område. En risikomelding<br>
+      er ikke et varsel, men en melding
+      om vanskeligt vejr, som kan udvikle sig til et varsel.</p>
+
+    <section class="info-graphic">
+
+
+      <h2>Risikomelding!</h2>
+
+      <div class="items">
+        <div class="item" onclick="showInfo('kat1')">Kategori 1: Voldsomt vejr</div>
+
+        <p class="item-text">Hold dig opdateret på vejrudsigten.<br>
+          Vær opmærksom på ændringer i vejret.<br>
+          Undgå unødige udendørsaktiviteter.
+
+
+        <div class="item" onclick="showInfo('kat2')">Kategori 2: Farligt vejr</div>
+
+        <p class="item-text">Begræns unødige rejser.<br>
+          Sikre løse genstande udendørs.<br>
+          Følg myndighedernes anvisninger.<br>
+          Hold dig indendørs hvis muligt.</p>
+
+        <div class="item" onclick="showInfo('kat3')">Kategori 3: Meget farligt vejr</div>
+
+        <p class="item-text">Bliv indenfor og søg sikkerhed.<br>
+          Undgå alle former for transport.<br>
+          Følg officielle advarsler nøje.<br>
+          Indberet din nødsituation ved akut fare.<br>
+        </p>
+
+      </div>
+      <p class="akut"> Hvis situationen er akut, indberet din nødsituation.</p>
+
+    </section>
+    <div class="info-text">
+      <h2>Hvad skal du gøre?</h2>
+
+      <div id="right-box-content">
+        <p>Klik på en kategori for at læse mere</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <nav>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+  <script>
+    function showInfo(category) {
+      const box = document.getElementById("right-box-content");
+
+      if (category === "kat1") {
+        box.innerHTML = `
+        <h3>Kategori 1: Voldsomt vejr</h3>
+        <p>Hold dig opdateret på vejrudsigten.<br> 
+          Vær opmærksom på ændringer i vejret.<br>
+           Undgå unødige udendørsaktiviteter</p>
+      `;
+      }
+
+      else if (category === "kat2") {
+        box.innerHTML = `
+        <h3>Kategori 2: Farligt vejr</h3>
+        <p>Begræns unødige rejser.<br>
+          Sikre løse genstande udendørs.<br>
+          Følg myndighedernes anvisninger.<br>
+          Hold dig indendørs hvis muligt.</p>
+      `;
+      }
+
+      else if (category === "kat3") {
+        box.innerHTML = `
+        <h3>Kategori 3: Meget farligt vejr</h3>
+        Bliv indenfor og søg sikkerhed.<br>
+        Undgå alle former for transport.<br>
+        Følg officielle advarsler nøje.<br>
+        Indberet din nødsituation ved akut fare.<br>
+      `;
+      }
+    }
+  </script>
+
+  <script>
+    const button = document.getElementById("darkmode-btn");
+
+
+    if (localStorage.getItem("theme") === "dark") {
+      document.body.classList.add("darkmode");
+    }
+
+
+    button.addEventListener("click", function () {
+      document.body.classList.toggle("darkmode");
+
+      if (document.body.classList.contains("darkmode")) {
+        localStorage.setItem("theme", "dark");
+      } else {
+        localStorage.setItem("theme", "light");
+      }
+    });
+  </script>
+</body>
+
+</html>

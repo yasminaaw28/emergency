@@ -1,0 +1,336 @@
+body {
+  font-family: var(--font-family-sans);
+  color: var(--color-text);
+  background-color: white;
+}
+header {
+  height: min-content;
+  background-color: #1e3a8a;
+}
+#main-disclamer {
+  height: 225px;
+  background-color: var(--color-head-bg);
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding-left: 2rem;
+  padding-bottom: 2%;
+  margin-bottom: var(--margin-head-bottom);
+}
+#main-disclamer-content {
+  display: flex;
+  column-gap: 1rem;
+}
+main section {
+  padding: 20px;
+  border-radius: var(--border-radius);
+}
+h1 {
+  font-size: var(--font-h1-size);
+  font-weight: var(--font-weight-bold);
+  color: white;
+  margin: 5px 0;
+  line-height: 1.3rem;
+  text-align: left;
+}
+
+#instruction h1,
+#register h1 {
+  margin-top: 0px;
+  margin-bottom: 30px;
+  padding: 15px 15px;
+  background-color: #3b82f6;
+  font-size: 18px;
+  width: 100%;
+  text-align: center;
+}
+#instruction p {
+  grid-column: 1/-1;
+  margin-bottom: 20px;
+  font-size: var(--font-h2-size);
+  line-height: 1.5rem;
+}
+.sub {
+  font-size: var(--font-sub1-size);
+  font-weight: var(--font-weight-light);
+  color: var(--color-text-inverted);
+}
+h2 {
+  font-size: 20px;
+  color: red;
+  font-family: Arial, sans-serif;
+  margin-bottom: 25px;
+}
+h3 {
+  font-size: 17px;
+  font-family: Arial, sans-serif;
+  margin-bottom: 25px;
+}
+main > h1 {
+  width: calc(80% - 6rem);
+}
+/* NAVIGATION STRUCTURES */
+header > nav {
+  height: 100%;
+  background-color: #1e3a8a;
+}
+nav ul {
+  list-style: none;
+}
+a {
+  font-family: var(--font-family-sans);
+}
+nav a {
+  text-decoration: none;
+  color: var(--color-text);
+}
+/* Måske skal du lave en ny regel for logotype-wrapper, når du har lavet din logotype */
+#logotype-wrapper {
+  background-color: #1e3a8a;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  height: 3.6rem;
+}
+#logotype-wrapper > a {
+  color: white;
+  font-size: var(--font-logotype-size);
+  font-weight: var(--font-weight-medium);
+  width: max-content;
+  margin-left: 1rem;
+}
+/* Global menu */
+header nav li a {
+  margin: 1.5rem;
+  background-color: #1e3a8a;
+  color: white;
+  font-size: var(--followup-text-size);
+  padding: 0.5rem 1rem;
+  border-radius: var(--border-radius-links);
+}
+/* Pilen efter menu-tekst */
+header > nav li > a:after {
+  content: " \2192";
+}
+/* Global menu hover effekt - Lav den om til det, du synes */
+
+nav a:active {
+  background-color: white;
+}
+
+/* FOOTER */
+footer {
+  background-color: #1e3a8a;
+}
+
+footer a {
+  font-size: 0.5rem;
+}
+p {
+  font-family: Arial, sans-serif;
+}
+.items {
+  margin-top: 20px;
+}
+
+.item {
+  background-color: #f5f7fa;
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-top: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.item:hover {
+  background-color: #e8f0ff;
+}
+
+.item-text {
+  display: none;
+  margin: 10px 0 0 0;
+  padding: 15px 20px;
+  background-color: white;
+  border-left: 4px solid #1e3a8a;
+  border-radius: 6px;
+  line-height: 1.6;
+}
+
+.item-text.active {
+  display: block;
+}
+.akut {
+  margin-top: 30px;
+}
+details {
+  margin: 0;
+  background-color: #f5f7fa;
+  border-radius: 8px;
+  padding: 15px 20px;
+}
+
+details + details {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+summary {
+  list-style: none;
+  cursor: pointer;
+  font-weight: lighter;
+}
+details p {
+  margin-top: 20px;
+  font-size: 14px;
+}
+.inf {
+  margin-left: 35px;
+}
+.udfyld {
+  margin-bottom: 10px;
+}
+body {
+  background-color: white;
+  color: black;
+}
+
+body.darkmode {
+  background-color: #121212;
+  color: #f5f5f5;
+}
+
+body.darkmode .info-graphic,
+body.darkmode .info-text,
+body.darkmode details {
+  background-color: #1e1e1e;
+  color: white;
+}
+body.darkmode .info-text h2 {
+  background-color: transparent;
+}
+body.darkmode header,
+body.darkmode footer {
+  background-color: #1e3a8a;
+}
+
+body.darkmode .item {
+  background-color: #2a2a2a;
+  color: white;
+}
+
+body.darkmode h2,
+body.darkmode h3 {
+  color: #ff5a5a;
+}
+body.darkmode #info-box,
+body.darkmode #info-box p,
+body.darkmode #info-box h2,
+body.darkmode #info-box h3 {
+  color: white;
+}
+#darkmode-btn {
+  background: none;
+  border: 2px solid white;
+  color: white;
+  padding: 10px 20px;
+  font-size: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  min-width: 120px;
+  flex: 0;
+}
+.frontpage-main {
+  padding: 2rem 1rem 4rem 1rem;
+}
+
+.hero {
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  padding: 3rem 2rem;
+  text-align: center;
+  margin: 2rem 1rem;
+  text-align: center;
+}
+
+.hero h1 {
+  color: red;
+  background: none;
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  padding: 0;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.hero-text {
+  font-size: 18px;
+  max-width: 900px;
+  margin: 0 auto 2rem auto;
+  line-height: 1.6;
+}
+.hero-sub {
+  color: red;
+  font-size: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.hero-btn {
+  text-decoration: none;
+  background-color: #1e3a8a;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.hero-btn-red {
+  background-color: red;
+}
+
+.front-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin: 2rem 1rem;
+}
+
+.front-card {
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  padding: 1.5rem;
+}
+
+.front-card h2 {
+  color: red;
+  margin-bottom: 1rem;
+}
+
+.front-card p {
+  line-height: 1.6;
+}
+
+body.darkmode .hero,
+body.darkmode .front-card {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+@media (max-width: 900px) {
+  .front-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+}

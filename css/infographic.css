@@ -1,0 +1,38 @@
+#head-txt {
+  fill: rgb(54, 54, 54);
+}
+.info-graphic,
+.info-text {
+  background-color: white;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+.info-graphic {
+  border-radius: 12px;
+  margin: 0px 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  padding: 20px;
+}
+.info-text h2 {
+  text-align: center;
+  background-color: white;
+  color: red;
+  margin-bottom: 25px;
+}
+.info-text h3 {
+  font-size: 18px;
+}
+.info-text > *:not(:first-child) {
+  margin: 0 clamp(1rem, 10%, 7rem);
+}
+.info-text p {
+  font-size: 20px;
+}
+.info-box {
+  background-color: white;
+}
+.info-box:nth-of-type(2n) {
+  background-color: white;
+}

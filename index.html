@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/burger.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="icon" type="image/png" href="img/fav.png">
+  <title>Emergency Site</title>
+</head>
+
+<body id="frontpage">
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html" class="logo-link">
+          <img src="Document.svg" alt="Advarsel logo">
+        </a>
+      </div>
+
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Instruktioner</a></li>
+        <li><a class="menuItem" href="register.html">Indberet</a></li>
+      </ul>
+
+      <button id="darkmode-btn">Dark mode</button>
+
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="frontpage-main">
+    <section class="hero">
+      <h1>ADVARSEL</h1>
+      <h2 class="hero-sub">Oversvømmelse</h2>
+      <p class="hero-text">
+        Få vigtig information om oversvømmelse, læs sikkerhedsråd
+        og indberet din nødsituation hurtigt.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="instruction.html" class="hero-btn">Se instruktioner</a>
+        <a href="register.html" class="hero-btn hero-btn-red">Indberet nødsituation</a>
+      </div>
+    </section>
+
+    <section class="front-cards">
+      <article class="front-card">
+        <h2>Hvad sker der?</h2>
+        <p>
+          Her kan du finde information om oversvømmelse og hvad du skal gøre,
+          hvis situationen bliver farlig.
+        </p>
+      </article>
+
+      <article class="front-card">
+        <h2>Sådan hjælper siden</h2>
+        <p>
+          Du kan læse instruktioner, holde dig opdateret og sende en indberetning,
+          hvis du eller andre har brug for hjælp.
+        </p>
+      </article>
+
+      <article class="front-card">
+        <h2>Ved akut fare</h2>
+        <p>
+          Søg sikkerhed med det samme og følg myndighedernes anvisninger.
+          Brug indberet-siden, hvis du har brug for hjælp.
+        </p>
+      </article>
+    </section>
+
+    <details>
+      <summary>Følg myndighedernes råd</summary>
+      <p>
+        Lyt til officielle meldinger fra myndighederne og følg deres anvisninger.
+        Hold dig opdateret via radio, nyheder eller officielle hjemmesider.
+      </p>
+    </details>
+
+    <details>
+      <summary>Søg sikkerhed hurtigt</summary>
+      <p>
+        Forlad området hvis det bliver farligt, og søg mod højere terræn.
+        Undgå oversvømmede områder og følg anviste evakueringsruter.
+      </p>
+    </details>
+
+    <details>
+      <summary>Hold dig opdateret</summary>
+      <p>
+        Følg udviklingen i vejret og vær opmærksom på nye varsler.
+        Informer familie og andre om din situation, hvis det er muligt.
+      </p>
+    </details>
+  </main>
+
+  <footer>
+    <nav>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+  <script>
+    const button = document.getElementById("darkmode-btn");
+
+    if (localStorage.getItem("theme") === "dark") {
+      document.body.classList.add("darkmode");
+    }
+
+    if (button) {
+      button.addEventListener("click", function () {
+        document.body.classList.toggle("darkmode");
+
+        if (document.body.classList.contains("darkmode")) {
+          localStorage.setItem("theme", "dark");
+        } else {
+          localStorage.setItem("theme", "light");
+        }
+      });
+    }
+  </script>

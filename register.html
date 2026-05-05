@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/burger.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/form.css">
+  <link rel="icon" type="image/png" href="img/fav.png">
+  <title>Emergency Site</title>
+</head>
+
+<body id="register">
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html" class="logo-link">
+          <img src="Document.svg" alt="Advarsel logo">
+        </a>
+      </div>
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Instruktioner</a></li>
+        <li><a class="menuItem" href="register.html">Indberet</a></li>
+      </ul>
+      <button id="darkmode-btn">Dark mode</button>
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Indberet din nødsituation</h1>
+    <h2 class="udfyld">Udfyld formularen</h2>
+
+    <form>
+
+      <fieldset>
+
+        <legend>Personlige oplysninger</legend>
+
+        <label for="name">Fulde navn:</label><br>
+        <input type="text" id="name"><br><br>
+
+
+        <label for="nummer">Telefon-nummer:</label><br>
+        <input type="tel" id="nummer"><br><br>
+
+
+        <label for="adresse">Hvor befinder du dig præcist?:</label><br>
+        <input type="text" id="adresse"><br><br>
+
+
+      </fieldset>
+
+      <fieldset>
+        <legend>Er du i akut fare?</legend>
+
+        <input type="radio" id="ja" name="fare">
+        <label for="ja">Ja</label><br>
+
+        <input type="radio" id="nej" name="fare">
+        <label for="nej">Nej</label><br>
+
+      </fieldset>
+
+      <fieldset>
+        <legend>Hvor mange er fanget eller behøver hjælp?</legend>
+
+        <input type="radio" id="1" name="personer">
+        <label for="1">1</label><br>
+
+        <input type="radio" id="2" name="personer">
+        <label for="2">2</label><br>
+
+        <input type="radio" id="3" name="personer">
+        <label for="3">3</label><br>
+
+        <input type="radio" id="4" name="personer">
+        <label for="4">4</label><br>
+
+        <input type="radio" id="5+" name="personer">
+        <label for="5+">5+</label><br>
+
+      </fieldset>
+
+      <fieldset>
+        <legend>Hvad har du behov for?</legend>
+
+        <input type="checkbox" id="medicin" name="medicin">
+        <label for="medicin">Medicinsk hjælp</label><br>
+
+        <input type="checkbox" id="mad" name="mad">
+        <label for="mad">Mad og vand</label><br>
+
+        <input type="checkbox" id="ophold" name="ophold">
+        <label for="ophold">Midlertidigt ophold</label><br>
+
+      </fieldset>
+
+      <button class="indsend">Indsend</button>
+
+    </form>
+
+
+  </main>
+  <footer>
+    <nav>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+  <script>
+    const button = document.getElementById("darkmode-btn");
+
+
+    if (localStorage.getItem("theme") === "dark") {
+      document.body.classList.add("darkmode");
+    }
+
+
+    button.addEventListener("click", function () {
+      document.body.classList.toggle("darkmode");
+
+      if (document.body.classList.contains("darkmode")) {
+        localStorage.setItem("theme", "dark");
+      } else {
+        localStorage.setItem("theme", "light");
+      }
+    });
+  </script>
+</body>
+
+</html>
